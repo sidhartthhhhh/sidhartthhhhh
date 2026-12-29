@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="t d"><title id="t">Sidhartha Singh, backend engineer</title><desc id="d">An animated parcel moves from order to API, queue, courier and tracking.</desc><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.n{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700}
+.p{animation:move 10s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes move{0%,13%{transform:translateX(0px)}20%,33%{transform:translateX(195px)}40%,53%{transform:translateX(390px)}60%,73%{transform:translateX(585px)}80%,93%{transform:translateX(780px)}99.9%{transform:translateX(780px)}}
+.m{opacity:0;animation:msg 10s linear infinite}
+@keyframes msg{0%,1%{opacity:0}2%,19%{opacity:1}20%,100%{opacity:0}}
+.r{opacity:0;animation:ring 10s linear infinite}
+@keyframes ring{0%{opacity:0}3%,14%{opacity:1}22%,100%{opacity:0}}
+.d{stroke-dasharray:3 11;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){.p,.m,.r,.d{animation:none}.p{transform:translateX(780px)}.m.last{opacity:1}}
+</style>
+<rect width="1000" height="500" rx="18" fill="#0a1a1f"/>
+<text x="60" y="122" class="n" font-size="70" letter-spacing="-2" fill="#f3f7f2">Sidhartha Singh</text>
+<text x="62" y="172" class="n" font-size="30" style="font-weight:400" fill="#a9c1bd">I build the backend that keeps things moving.</text>
+<rect x="60" y="212" width="880" height="56" rx="10" fill="#10282e"/><text x="82" y="248" font-size="23" fill="#5f8a86">event</text>
+<text x="176" y="248" font-size="23" fill="#ffc247" class="m" style="animation-delay:0s">order.created</text>
+<text x="176" y="248" font-size="23" fill="#ffc247" class="m" style="animation-delay:2s">request.validated</text>
+<text x="176" y="248" font-size="23" fill="#ffc247" class="m" style="animation-delay:4s">job.queued</text>
+<text x="176" y="248" font-size="23" fill="#ffc247" class="m" style="animation-delay:6s">shipment.booked</text>
+<text x="176" y="248" font-size="23" fill="#8fe3b0" class="m last" style="animation-delay:8s">parcel.delivered</text>
+<path d="M110 372H890" stroke="#1f454c" stroke-width="10" stroke-linecap="round"/><path class="d" d="M110 372H890" stroke="#4d8c8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="110" cy="372" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:0s" cx="110" cy="372" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="110" y="438" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Order</text><text x="110" y="463" text-anchor="middle" font-size="16" fill="#8fb0ac">any store</text>
+<circle cx="305" cy="372" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:2s" cx="305" cy="372" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="305" y="438" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">API</text><text x="305" y="463" text-anchor="middle" font-size="16" fill="#8fb0ac">Django</text>
+<circle cx="500" cy="372" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:4s" cx="500" cy="372" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="500" y="438" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Queue</text><text x="500" y="463" text-anchor="middle" font-size="16" fill="#8fb0ac">Celery + Redis</text>
+<circle cx="695" cy="372" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:6s" cx="695" cy="372" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="695" y="438" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Courier</text><text x="695" y="463" text-anchor="middle" font-size="16" fill="#8fb0ac">carrier APIs</text>
+<circle cx="890" cy="372" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:8s" cx="890" cy="372" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="890" y="438" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Tracking</text><text x="890" y="463" text-anchor="middle" font-size="16" fill="#8fb0ac">live updates</text>
+<g class="p"><rect x="93" y="355" width="34" height="34" rx="5" fill="#ffc247"/><path d="M93 368H127M110 355V368" stroke="#a96f00" stroke-width="4"/></g></svg>
