@@ -1,6 +1,6 @@
-<a href="https://sidhartha-resume.vercel.app/"><img src="assets/orders-banner.svg" width="100%" alt="I build the backend that keeps orders moving, from order to API, queue, courier and tracking."></a>
+<a href="https://sidhartha-resume.vercel.app/"><img src="assets/backend-banner.svg" width="100%" alt="I build the backend your business runs on: APIs, databases, background jobs and connected services."></a>
 
-I'm a software engineer in Bengaluru, working on logistics systems at Logistos: shipment booking, courier integrations, tracking and billing. My work includes integrations with Delhivery, XpressBees and Amazon.
+I'm a backend engineer in Bengaluru. I build APIs, databases, integrations and automation for websites, mobile apps and business tools. At Logistos, I work on production systems that connect with services such as Amazon, Delhivery and XpressBees.
 
 **[Portfolio](https://sidhartha-resume.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sidhartthhhhh/)** &nbsp;·&nbsp; **[Email me](mailto:sidhartthhhhh712@gmail.com)**
 
@@ -9,8 +9,8 @@ I'm a software engineer in Bengaluru, working on logistics systems at Logistos: 
 | You need | I build |
 | --- | --- |
 | A backend for a website or app | APIs, logins, databases and admin areas |
-| Your tools connected to each other | Courier, marketplace and third-party API integrations |
-| Less manual work | Automated orders, tracking updates and reports |
+| Your tools connected to each other | Integrations with the apps and services you already use |
+| Less manual work | Automated tasks, alerts and reports |
 
 ## Selected projects
 

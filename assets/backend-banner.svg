@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" role="img" aria-labelledby="t d"><title id="t">I build the backend your business runs on</title><desc id="d">An animated request moves from app to API, database, background jobs and connected services.</desc><style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.n{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:700}
+.p{animation:move 10s cubic-bezier(.6,0,.3,1) infinite}
+@keyframes move{0%,13%{transform:translateX(0px)}20%,33%{transform:translateX(195px)}40%,53%{transform:translateX(390px)}60%,73%{transform:translateX(585px)}80%,93%{transform:translateX(780px)}99.9%{transform:translateX(780px)}}
+.m{opacity:0;animation:msg 10s linear infinite}
+@keyframes msg{0%,1%{opacity:0}2%,19%{opacity:1}20%,100%{opacity:0}}
+.r{opacity:0;animation:ring 10s linear infinite}
+@keyframes ring{0%{opacity:0}3%,12%{opacity:1}15%,100%{opacity:0}}
+.d{stroke-dasharray:3 11;animation:dash 1s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){.p,.m,.r,.d{animation:none}.p{transform:translateX(780px)}.m.last{opacity:1}}
+</style>
+<rect width="1000" height="490" rx="18" fill="#0a1a1f"/>
+<text x="60" y="98" class="n" font-size="54" letter-spacing="-1.5" fill="#f3f7f2">I build the backend</text>
+<text x="60" y="160" class="n" font-size="54" letter-spacing="-1.5" fill="#ffc247">your business runs on.</text>
+<rect x="60" y="212" width="880" height="60" rx="10" fill="#10282e"/>
+<g class="m" style="animation-delay:0s"><text x="84" y="250" font-size="24" fill="#ffc247">request.received</text><text x="372" y="250" class="n" style="font-weight:400" font-size="25" fill="#f3f7f2">Someone uses your website or app</text></g>
+<g class="m" style="animation-delay:2s"><text x="84" y="250" font-size="24" fill="#ffc247">user.verified</text><text x="372" y="250" class="n" style="font-weight:400" font-size="25" fill="#f3f7f2">Logins and permissions are checked</text></g>
+<g class="m" style="animation-delay:4s"><text x="84" y="250" font-size="24" fill="#ffc247">data.saved</text><text x="372" y="250" class="n" style="font-weight:400" font-size="25" fill="#f3f7f2">Your data is stored and organised</text></g>
+<g class="m" style="animation-delay:6s"><text x="84" y="250" font-size="24" fill="#ffc247">job.finished</text><text x="372" y="250" class="n" style="font-weight:400" font-size="25" fill="#f3f7f2">Repeat work runs by itself</text></g>
+<g class="m last" style="animation-delay:8s"><text x="84" y="250" font-size="24" fill="#8fe3b0">services.synced</text><text x="372" y="250" class="n" style="font-weight:400" font-size="25" fill="#f3f7f2">Your other tools stay up to date</text></g>
+<path d="M110 364H890" stroke="#1f454c" stroke-width="10" stroke-linecap="round"/><path class="d" d="M110 364H890" stroke="#4d8c8a" stroke-width="3" stroke-linecap="round"/>
+<circle cx="110" cy="364" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:0s" cx="110" cy="364" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="110" y="430" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">App</text><text x="110" y="455" text-anchor="middle" font-size="16" fill="#8fb0ac">web or mobile</text>
+<circle cx="305" cy="364" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:2s" cx="305" cy="364" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="305" y="430" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">API</text><text x="305" y="455" text-anchor="middle" font-size="16" fill="#8fb0ac">Django</text>
+<circle cx="500" cy="364" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:4s" cx="500" cy="364" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="500" y="430" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Database</text><text x="500" y="455" text-anchor="middle" font-size="16" fill="#8fb0ac">PostgreSQL</text>
+<circle cx="695" cy="364" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:6s" cx="695" cy="364" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="695" y="430" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Jobs</text><text x="695" y="455" text-anchor="middle" font-size="16" fill="#8fb0ac">Celery + Redis</text>
+<circle cx="890" cy="364" r="31" fill="#0a1a1f" stroke="#33646a" stroke-width="3"/><circle class="r" style="animation-delay:8s" cx="890" cy="364" r="38" fill="none" stroke="#ffc247" stroke-width="3"/>
+<text x="890" y="430" text-anchor="middle" class="n" font-size="23" fill="#f3f7f2">Services</text><text x="890" y="455" text-anchor="middle" font-size="16" fill="#8fb0ac">any API</text>
+<g class="p"><rect x="93" y="347" width="34" height="34" rx="5" fill="#ffc247"/><path d="M105 356L98 364L105 372M115 356L122 364L115 372" fill="none" stroke="#5c3b00" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
