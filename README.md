@@ -1,4 +1,4 @@
-<a href="https://sidhartha-resume.vercel.app/"><img src="assets/hero.svg" width="100%" alt="Sidhartha Singh. I build the backend that keeps things moving."></a>
+<a href="https://sidhartha-resume.vercel.app/"><img src="assets/hero.svg" width="100%" alt="I build the backend that keeps orders moving, from order to API, queue, courier and tracking."></a>
 
 I'm a software engineer in Bengaluru, working on logistics systems at Logistos: shipment booking, courier integrations, tracking and billing. My work includes integrations with Delhivery, XpressBees and Amazon.
 
